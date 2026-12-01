@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:06:13.887Z",
+  "updated": "2026-12-01T20:11:01.080Z",
   "games": [
     {
       "id": "rocketleague",
@@ -61,7 +61,7 @@
       "source": "live",
       "rank": "Gold",
       "division": "3",
-      "points": 6309,
+      "points": 6782,
       "pointsLabel": "RP",
       "playlist": "Ranked Battle Royale",
       "rankImg": "https://api.mozambiquehe.re/assets/ranks/gold3.png",

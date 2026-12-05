@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:55:20.971Z",
+  "updated": "2026-12-05T19:02:18.482Z",
   "games": [
     {
       "id": "rocketleague",
@@ -61,7 +61,7 @@
       "source": "live",
       "rank": "Gold",
       "division": "1",
-      "points": 8473,
+      "points": 8422,
       "pointsLabel": "RP",
       "playlist": "Ranked Battle Royale",
       "rankImg": "https://api.mozambiquehe.re/assets/ranks/gold1.png",
@@ -72,11 +72,11 @@
         "note": ""
       },
       "level": 456,
-      "avatar": "https://api.mozambiquehe.re/assets/icons/pathfinder.png",
+      "avatar": "https://api.mozambiquehe.re/assets/icons/wraith.png",
       "stats": [
         {
           "label": "Legende",
-          "value": "Pathfinder"
+          "value": "Wraith"
         },
         {
           "label": "Karriere-Kills",

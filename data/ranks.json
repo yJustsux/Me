@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:01:24.404Z",
+  "updated": "2026-12-06T10:59:52.079Z",
   "games": [
     {
       "id": "rocketleague",
@@ -61,7 +61,7 @@
       "source": "live",
       "rank": "Platinum",
       "division": "4",
-      "points": 9131,
+      "points": 9198,
       "pointsLabel": "RP",
       "playlist": "Ranked Battle Royale",
       "rankImg": "https://api.mozambiquehe.re/assets/ranks/platinum4.png",
@@ -71,7 +71,7 @@
         "points": "",
         "note": ""
       },
-      "level": 456,
+      "level": 457,
       "avatar": "https://api.mozambiquehe.re/assets/icons/wraith.png",
       "stats": [
         {

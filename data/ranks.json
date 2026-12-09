@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:01:39.779Z",
+  "updated": "2026-12-09T15:50:58.070Z",
   "games": [
     {
       "id": "rocketleague",
@@ -60,11 +60,11 @@
       "profileUrl": "https://apex.tracker.gg/apex/profile/origin/yJustusx/overview",
       "source": "live",
       "rank": "Platinum",
-      "division": "4",
-      "points": 9192,
+      "division": "3",
+      "points": 9461,
       "pointsLabel": "RP",
       "playlist": "Ranked Battle Royale",
-      "rankImg": "https://api.mozambiquehe.re/assets/ranks/platinum4.png",
+      "rankImg": "https://api.mozambiquehe.re/assets/ranks/platinum3.png",
       "peak": {
         "rank": "Master",
         "division": "",

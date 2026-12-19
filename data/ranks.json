@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:03:30.641Z",
+  "updated": "2026-12-19T13:13:57.615Z",
   "games": [
     {
       "id": "rocketleague",
@@ -59,12 +59,12 @@
       "platform": "Origin / PC",
       "profileUrl": "https://apex.tracker.gg/apex/profile/origin/yJustusx/overview",
       "source": "live",
-      "rank": "Unranked",
-      "division": "0",
-      "points": 0,
+      "rank": "Platinum",
+      "division": "4",
+      "points": 8594,
       "pointsLabel": "RP",
       "playlist": "Ranked Battle Royale",
-      "rankImg": "https://api.mozambiquehe.re/assets/ranks/unranked4.png",
+      "rankImg": "https://api.mozambiquehe.re/assets/ranks/platinum4.png",
       "peak": {
         "rank": "Master",
         "division": "",
@@ -72,11 +72,11 @@
         "note": ""
       },
       "level": 458,
-      "avatar": "https://api.mozambiquehe.re/assets/icons/wraith.png",
+      "avatar": "https://api.mozambiquehe.re/assets/icons/caustic.png",
       "stats": [
         {
           "label": "Legende",
-          "value": "Wraith"
+          "value": "Caustic"
         },
         {
           "label": "Karriere-Kills",
